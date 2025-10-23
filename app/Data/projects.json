@@ -24,7 +24,7 @@
         "buttonTitle": "View Codes"
     },
     {
-        "video": "/Videos/EVL.mp4",
+        "video": "/Videos/evl.mp4",
         "title": "E-Visitor's Logbbok (Internship)",
         "Description": "An online appointment and queuing system designed to streamline visitor management.",
         "Tech_Stack_Info": "PHP, HTML, CSS, Javascript, MYSQL",
