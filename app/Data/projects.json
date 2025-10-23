@@ -8,7 +8,7 @@
         "buttonTitle": "This Website is PRIVATE"
     },
     {
-        "video": "https://domcjrh4a8kyfhdm.public.blob.vercel-storage.com/besties%20project.mp4",
+        "video": "/Videos/besties project.mp4",
         "title": "Bestie's Landing Page (Freelance)",
         "Description": "A landing page for BESTIES TRENDY COLLECTION GARMENTS TRADING L.L.C ",
         "Tech_Stack_Info": "React, Tailwind CSS",
