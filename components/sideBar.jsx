@@ -43,7 +43,7 @@ export default function SideBar(){
     return(
         <>  
             {loading ? (
-                <div className="fixed top-0 h-screen w-full z-50 bg-white opacity-30">
+                <div className="fixed top-0 h-screen w-full z-30 bg-white opacity-30">
                     <div className="flex flex-col items-center justify-center h-screen">
                         <Loader className="animate-spin" size={35}/>
                         <p className="animate-pulse">Loading please wait. . .</p>
