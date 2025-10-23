@@ -1,6 +1,6 @@
 [
     {
-        "video": "/Videos/E-Request-System.mp4",
+        "video": "/Videos/e-request-system.mp4",
         "title": "E-Request System (Certificate of Employment)",
         "Description": "An web-based platform to request a certificate of employment",
         "Tech_Stack_Info": "Next JS, React JS, Tailwind CSS, ShadCN, Rest API, MySQL",
@@ -8,7 +8,7 @@
         "buttonTitle": "This Website is PRIVATE"
     },
     {
-        "video": "/Videos/besties project.mp4",
+        "video": "https://domcjrh4a8kyfhdm.public.blob.vercel-storage.com/besties%20project.mp4",
         "title": "Bestie's Landing Page (Freelance)",
         "Description": "A landing page for BESTIES TRENDY COLLECTION GARMENTS TRADING L.L.C ",
         "Tech_Stack_Info": "React, Tailwind CSS",
