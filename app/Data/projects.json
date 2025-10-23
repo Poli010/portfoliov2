@@ -1,0 +1,43 @@
+[
+    {
+        "video": "/Videos/E-Request-System.mp4",
+        "title": "E-Request System (Certificate of Employment)",
+        "Description": "An web-based platform to request a certificate of employment",
+        "Tech_Stack_Info": "Next JS, React JS, Tailwind CSS, ShadCN, Rest API, MySQL",
+        "link": "/",
+        "buttonTitle": "This Website is PRIVATE"
+    },
+    {
+        "video": "/Videos/besties project.mp4",
+        "title": "Bestie's Landing Page (Freelance)",
+        "Description": "A landing page for BESTIES TRENDY COLLECTION GARMENTS TRADING L.L.C ",
+        "Tech_Stack_Info": "React, Tailwind CSS",
+        "link": "https://www.bestiesuae.com/",
+        "buttonTitle": "View Website"
+    },
+    {
+        "video": "/Videos/capstone.mp4",
+        "title": "E-Locator Services (Capstone)",
+        "Description": "E-Locator Services is a web-based platform that helps users find nearby technicians and electricians quickly and easily.",
+        "Tech_Stack_Info": "PHP, HTML, CSS, Javascript, MYSQL",
+        "link": "https://github.com/Poli010/Capstone",
+        "buttonTitle": "View Codes"
+    },
+    {
+        "video": "/Videos/EVL.mp4",
+        "title": "E-Visitor's Logbbok (Internship)",
+        "Description": "An online appointment and queuing system designed to streamline visitor management.",
+        "Tech_Stack_Info": "PHP, HTML, CSS, Javascript, MYSQL",
+        "link": "https://github.com/Poli010/DEPED-PROJECT_Electronics-Visitors-Logbook-System",
+        "buttonTitle": "View Codes"
+    },
+    {
+        "video": "/Videos/RIS.mp4",
+        "title": "E-Requisition and Issue Slip (Internship)",
+        "Description": "An online system developed for DepEd to efficiently track inventory and monitor issued items.",
+        "Tech_Stack_Info": "PHP, HTML, CSS, Javascript, MYSQL",
+        "link": "https://github.com/Poli010/DEPED-PROJECT_RIS-SYSTEM",
+        "buttonTitle": "View Codes"
+    }
+    
+]
