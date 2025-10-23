@@ -35,7 +35,7 @@ export async function POST(request) {
         const mailOptions2 = {
             from: process.env.EMAIL_USER,
             to: email,
-            subject: `Thanks for contactine me!`,
+            subject: `Thanks for reaching out!`,
             html: `
                 <div style="font-family: Arial, sans-serif; color: #333; padding: 10px;">
                     <p>Hi <strong>${name}</strong>,</p>
