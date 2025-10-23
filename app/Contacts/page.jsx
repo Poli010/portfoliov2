@@ -24,7 +24,7 @@ export default function Contacts(){
     function SendMessage(e){
         e.preventDefault();
         setIsClicked(true);
-        axios.post('http://localhost:3000/api/send-email',{
+        axios.post('https://portfoliov2-lake-nine.vercel.app/api/send-email',{
             name: name,
             email: email,
             message: message
