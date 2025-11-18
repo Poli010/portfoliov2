@@ -33,7 +33,7 @@ export async function POST(request) {
         };
 
         const mailOptions2 = {
-            from: process.env.EMAIL_USER,
+            from:`"Arnold Ivan Policarpio" <process.env.EMAIL_USER>`,
             to: email,
             subject: `Thanks for reaching out!`,
             html: `
