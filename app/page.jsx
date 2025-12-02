@@ -17,8 +17,8 @@ export default function Index(){
     
     function downloadCV(){
         const link = document.createElement("a");
-        link.href = "/CV/ARNOLD_IVAN_POLICARPIO_CV.pdf";
-        link.download = "Arnold-Ivan-Policarpio-CV.pdf";
+        link.href = "/CV/POLICARPIO_ARNOLD_IVAN_CV.pdf";
+        link.download = "POLICARPIO_ARNOLD_IVAN_CV.pdf";
         document.body.appendChild(link);
         link.click();
         document.body.removeChild(link);
